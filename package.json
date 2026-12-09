@@ -1,0 +1,20 @@
+{
+  "name": "rose-corp-company-profile",
+  "version": "1.0.0",
+  "description": "Rose Corp — Editorial company profile with design systems and workflow automation showcase",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && python3 -m http.server 8000 --directory .",
+    "preview": "python3 -m http.server 8000 --directory ."
+  },
+  "keywords": [
+    "company-profile",
+    "design-systems",
+    "workflow-automation",
+    "bootstrap5",
+    "static-site"
+  ],
+  "author": "Rose Corp Studio",
+  "license": "MIT"
+}

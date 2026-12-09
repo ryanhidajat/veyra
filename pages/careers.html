@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers — Studio Rose Corp</title>
+  <meta name="description" content="Budaya kerja, benefit tim, dan lowongan terbuka di Studio Rose Corp." />
+  <link rel="stylesheet" href="../assets/vendor/bootstrap.min.css" />
+  <link rel="stylesheet" href="../assets/css/theme.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+<!-- ===== START PARTIAL: TOP BAR (Optional — remove/toggle this block if not needed) ===== -->
+<div class="topbar py-2 border-bottom border-dark-subtle d-none d-md-block">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <div class="d-flex flex-wrap align-items-center gap-3">
+        <span>Monday&ndash;Friday: 09:00&ndash;17:30 WIB</span>
+        <span aria-hidden="true">|</span>
+        <a href="mailto:hello@rosecorp.example">hello@rosecorp.example</a>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+622****4321">+62 22 8765 4321</a>
+      </div>
+      <div class="d-flex align-items-center gap-2" role="group" aria-label="Select language">
+        <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none fw-bold text-white" data-lang-btn="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none text-on-dark-muted" data-lang-btn="id" aria-pressed="false">ID</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ===== END PARTIAL: TOP BAR ===== -->
+
+<!-- ===== START PARTIAL: NAVBAR / HEADER ===== -->
+<header class="sticky-top navbar-corporate" data-sticky-nav>
+  <nav class="navbar navbar-expand-lg navbar-light py-3" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center text-decoration-none fw-bold fs-5" href="../index.html">
+        <span>Rose</span><span class="brand-rose-tag">Corp</span>
+      </a>
+
+      <button
+        class="navbar-toggler border-subtle shadow-none rounded-0"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#mobileNavDrawer"
+        aria-controls="mobileNavDrawer"
+        aria-label="Open navigation menu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Desktop Menu -->
+      <div class="collapse navbar-collapse d-none d-lg-flex">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link " href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="../pages/about.html">About</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle "
+              href="../pages/services.html"
+              id="servicesDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Services
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+              <li><a class="dropdown-item" href="../pages/services.html">All Services</a></li>
+              <li><hr class="dropdown-divider border-subtle" /></li>
+              <li><a class="dropdown-item" href="../pages/service-detail.html">Workflow Automation &amp; Systems</a></li>
+              <li><a class="dropdown-item" href="../pages/service-detail.html#design-system">Design Systems &amp; Product UI</a></li>
+              <li><a class="dropdown-item" href="../pages/service-detail.html#web-app">Internal Web Applications</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="../pages/projects.html">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="../pages/blog.html">Journal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="../pages/careers.html">Careers</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center">
+          <a href="../pages/contact.html" class="btn nav-cta-butter px-3 py-2">
+            Start a Discussion
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Offcanvas Menu (Bootstrap 5) -->
+  <div
+    class="offcanvas offcanvas-end bg-cream"
+    tabindex="-1"
+    id="mobileNavDrawer"
+    aria-labelledby="mobileNavDrawerLabel"
+  >
+    <div class="offcanvas-header border-bottom border-subtle bg-rose">
+      <h2 class="offcanvas-title h6 mb-0 fw-bold" id="mobileNavDrawerLabel">Rose Corp Menu</h2>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link py-2" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="../pages/about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="../pages/services.html">All Services</a></li>
+        <li class="nav-item"><a class="nav-link py-2 ps-3 small text-secondary-ink" href="../pages/service-detail.html">&rarr; Automation Systems Details</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="../pages/projects.html">Portfolio &amp; Case Studies</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="../pages/blog.html">Studio Journal</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="../pages/careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="../pages/faq.html">FAQ</a></li>
+      </ul>
+      <div class="pt-4 border-top border-subtle">
+        <a href="../pages/contact.html" class="btn btn-primary w-100 mb-2">Start a Discussion</a>
+        <p class="small text-secondary-ink mb-0">Bandung &middot; Jakarta &middot; +62 22 8765 4321</p>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- ===== END PARTIAL: NAVBAR / HEADER ===== -->
+
+
+  <main id="main-content">
+<!-- ===== START PARTIAL: BREADCRUMB BANNER (Inner Pages) ===== -->
+<section class="page-banner py-5">
+  <div class="container">
+    <nav aria-label="breadcrumb" class="mb-3">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="../index.html">Beranda</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Careers</li>
+      </ol>
+    </nav>
+    <div class="row align-items-end">
+      <div class="col-lg-8">
+        <h1 class="display-6 fw-bold mb-2">Bergabung di Meja Kerja Kami</h1>
+        <p class="lead fs-6 mb-0" style="color: var(--ink); opacity: 0.85;">Jam kerja wajar, ruang fokus panjang tanpa rapat berlebihan, dan standar karya yang bisa Anda banggakan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== END PARTIAL: BREADCRUMB BANNER ===== -->
+
+
+<!-- ===== START SECTION: CAREERS CULTURE & OPEN ROLES ===== -->
+<section class="section-py bg-cream border-bottom border-subtle">
+  <div class="container">
+    <div class="row g-4 mb-5">
+      <div class="col-md-4"><div class="p-4 bg-rose border border-subtle h-100"><h2 class="h6 mb-2">Rapat Minimal</h2><p class="small mb-0">Diskusi tertulis lebih diutamakan supaya Anda punya blok waktu fokus 4 jam utuh setiap hari.</p></div></div>
+      <div class="col-md-4"><div class="p-4 bg-seafoam border border-subtle h-100"><h2 class="h6 mb-2">Anggaran Belajar</h2><p class="small mb-0">Tunjangan tahunan untuk buku teknis, kursus pilihan, dan peralatan kerja ergonomis.</p></div></div>
+      <div class="col-md-4"><div class="p-4 bg-butter border border-subtle h-100"><h2 class="h6 mb-2">Kerja Hibrida</h2><p class="small mb-0">Tiga hari di studio Bandung/Jakarta untuk kolaborasi, dua hari kerja dari mana saja.</p></div></div>
+    </div>
+
+    <h2 class="h3 mb-3">Posisi Terbuka</h2>
+    <div class="accordion" id="careersAccordion">
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="role1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#role1Body" aria-expanded="true" aria-controls="role1Body">
+            Frontend Design Engineer (Bootstrap 5 / CSS Systems) — Bandung · Hibrida
+          </button>
+        </h3>
+        <div id="role1Body" class="accordion-collapse collapse show" aria-labelledby="role1" data-bs-parent="#careersAccordion">
+          <div class="accordion-body small text-secondary-ink">
+            <p class="mb-2">Menerjemahkan spesifikasi DESIGN.md menjadi antarmuka web modular, cepat, dan ramah keyboard.</p>
+            <ul class="mb-3">
+              <li>Nyaman menulis HTML semantik, CSS custom properties, dan Vanilla JS tanpa ketergantungan berlebih.</li>
+              <li>Peka terhadap ritme tipografi, kontras warna, dan kerapian detail di layar 320px hingga 1440px.</li>
+            </ul>
+            <a href="./contact.html" class="btn btn-sm btn-primary">Kirim Portfolio via Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="role2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#role2Body" aria-expanded="false" aria-controls="role2Body">
+            Backend Workflow Engineer (PHP 8.4 / Node.js) — Jakarta · Hibrida
+          </button>
+        </h3>
+        <div id="role2Body" class="accordion-collapse collapse" aria-labelledby="role2" data-bs-parent="#careersAccordion">
+          <div class="accordion-body small text-secondary-ink">
+            <p class="mb-2">Membangun antrean proses dokumen, integrasi API B2B, dan sistem audit log yang andal.</p>
+            <ul class="mb-3">
+              <li>Berpengalaman minimal 3 tahun membangun aplikasi produksi yang teruji.</li>
+              <li>Terbiasa menulis dokumentasi API ringkas dan pengujian otomatis.</li>
+            </ul>
+            <a href="./contact.html" class="btn btn-sm btn-primary">Kirim Portfolio via Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== END SECTION: CAREERS ===== -->
+  </main>
+
+<!-- ===== START PARTIAL: FOOTER ===== -->
+<footer class="site-footer pt-5">
+  <div class="container pb-5">
+    <div class="row g-4">
+      <!-- Column 1: Brand & Description (col-lg-4) -->
+      <div class="col-lg-4">
+        <a class="d-inline-flex align-items-center text-decoration-none fw-bold fs-5 text-white mb-3" href="../index.html">
+          <span>Rose</span><span class="px-2 ms-1 text-dark" style="background: var(--rose);">Corp</span>
+        </a>
+        <p class="small text-on-dark-muted mb-3">
+          A digital product engineering studio focused on design systems, workflow automation, and operational software that works seamlessly behind the scenes—based in Bandung and Jakarta since 2019.
+        </p>
+        <div class="d-flex gap-2" aria-label="Studio social media">
+          <a href="../pages/contact.html" class="btn btn-sm btn-outline-light border-dark-subtle" aria-label="LinkedIn Rose Corp">IN</a>
+          <a href="../pages/contact.html" class="btn btn-sm btn-outline-light border-dark-subtle" aria-label="GitHub Rose Corp">GH</a>
+          <a href="../pages/contact.html" class="btn btn-sm btn-outline-light border-dark-subtle" aria-label="Instagram Rose Corp">IG</a>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links (col-lg-2) -->
+      <div class="col-6 col-lg-2">
+        <h3 class="h6 text-white fw-semibold mb-3">Studio</h3>
+        <ul class="list-unstyled d-grid gap-2 small mb-0">
+          <li><a href="../pages/about.html">About Us</a></li>
+          <li><a href="../pages/projects.html">Portfolio</a></li>
+          <li><a href="../pages/careers.html">Careers</a></li>
+          <li><a href="../pages/blog.html">Journal</a></li>
+          <li><a href="../pages/faq.html">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Services / Solutions (col-lg-3) -->
+      <div class="col-6 col-lg-3">
+        <h3 class="h6 text-white fw-semibold mb-3">Core Services</h3>
+        <ul class="list-unstyled d-grid gap-2 small mb-0">
+          <li><a href="../pages/service-detail.html">Workflow Automation &amp; Documents</a></li>
+          <li><a href="../pages/services.html">Design Systems &amp; Product UI</a></li>
+          <li><a href="../pages/services.html">Internal Web Applications</a></li>
+          <li><a href="../pages/services.html">Client Portals &amp; Data Dashboards</a></li>
+          <li><a href="../pages/services.html">Performance &amp; Accessibility Audits</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact Info & Newsletter (col-lg-3) -->
+      <div class="col-lg-3">
+        <h3 class="h6 text-white fw-semibold mb-3">Contact &amp; Monthly Notes</h3>
+        <ul class="list-unstyled d-grid gap-2 small mb-3">
+          <li>Jl. Progo No. 28, Citarum, Bandung 40115</li>
+          <li><a href="tel:+622****4321">+62 22 8765 4321</a></li>
+          <li><a href="mailto:hello@rosecorp.example">hello@rosecorp.example</a></li>
+        </ul>
+        <form class="needs-validation" novalidate data-validate-form aria-label="Studio notes subscription form">
+          <div class="input-group input-group-sm">
+            <label for="footer-newsletter" class="visually-hidden">Office email address</label>
+            <input
+              id="footer-newsletter"
+              type="email"
+              class="form-control bg-transparent text-white border-dark-subtle"
+              placeholder="Your work email"
+              required
+            />
+            <button class="btn btn-accent" type="submit">Follow</button>
+          </div>
+          <div data-form-feedback aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-top border-dark-subtle py-3">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+        <div>&copy; 2026 Rose Corp Studio. Built lean, no bloat.</div>
+        <div class="d-flex gap-3">
+          <a href="../pages/privacy-policy.html">Privacy Policy</a>
+          <a href="../pages/terms.html">Terms &amp; Conditions</a>
+          <a href="../pages/404.html">404 Page</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- ===== END PARTIAL: FOOTER ===== -->
+
+<!-- ===== START PARTIAL: FLOATING ACTION BUTTONS (Opsional) ===== -->
+<div class="fab-stack" aria-label="Tindakan cepat">
+  <a
+    href="../pages/contact.html#kontak-form"
+    class="fab-btn fab-wa"
+    title="Ngobrol Langsung / Kontak"
+    aria-label="Konsultasi cepat"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+  </a>
+  <button
+    type="button"
+    class="fab-btn fab-top"
+    data-back-to-top
+    title="Kembali ke atas"
+    aria-label="Kembali ke atas halaman"
+  >
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+</div>
+<!-- ===== END PARTIAL: FLOATING ACTION BUTTONS ===== -->
+
+
+  <script src="../assets/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

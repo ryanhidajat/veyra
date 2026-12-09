@@ -1,0 +1,97 @@
+<!-- ===== START PARTIAL: NAVBAR / HEADER ===== -->
+<header class="sticky-top navbar-corporate" data-sticky-nav>
+  <nav class="navbar navbar-expand-lg navbar-light py-3" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center text-decoration-none fw-bold fs-5" href="{{ROOT}}index.html">
+        <span>Rose</span><span class="brand-rose-tag">Corp</span>
+      </a>
+
+      <button
+        class="navbar-toggler border-subtle shadow-none rounded-0"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#mobileNavDrawer"
+        aria-controls="mobileNavDrawer"
+        aria-label="Open navigation menu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Desktop Menu -->
+      <div class="collapse navbar-collapse d-none d-lg-flex">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link {{NAV_HOME}}" href="{{ROOT}}index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link {{NAV_ABOUT}}" href="{{ROOT}}pages/about.html">About</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle {{NAV_SERVICES}}"
+              href="{{ROOT}}pages/services.html"
+              id="servicesDropdown"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              Services
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+              <li><a class="dropdown-item" href="{{ROOT}}pages/services.html">All Services</a></li>
+              <li><hr class="dropdown-divider border-subtle" /></li>
+              <li><a class="dropdown-item" href="{{ROOT}}pages/service-detail.html">Workflow Automation &amp; Systems</a></li>
+              <li><a class="dropdown-item" href="{{ROOT}}pages/service-detail.html#design-system">Design Systems &amp; Product UI</a></li>
+              <li><a class="dropdown-item" href="{{ROOT}}pages/service-detail.html#web-app">Internal Web Applications</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link {{NAV_PROJECTS}}" href="{{ROOT}}pages/projects.html">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link {{NAV_BLOG}}" href="{{ROOT}}pages/blog.html">Journal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link {{NAV_CAREERS}}" href="{{ROOT}}pages/careers.html">Careers</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center">
+          <a href="{{ROOT}}pages/contact.html" class="btn nav-cta-butter px-3 py-2">
+            Start a Discussion
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Offcanvas Menu (Bootstrap 5) -->
+  <div
+    class="offcanvas offcanvas-end bg-cream"
+    tabindex="-1"
+    id="mobileNavDrawer"
+    aria-labelledby="mobileNavDrawerLabel"
+  >
+    <div class="offcanvas-header border-bottom border-subtle bg-rose">
+      <h2 class="offcanvas-title h6 mb-0 fw-bold" id="mobileNavDrawerLabel">Rose Corp Menu</h2>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link py-2" href="{{ROOT}}index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="{{ROOT}}pages/about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="{{ROOT}}pages/services.html">All Services</a></li>
+        <li class="nav-item"><a class="nav-link py-2 ps-3 small text-secondary-ink" href="{{ROOT}}pages/service-detail.html">&rarr; Automation Systems Details</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="{{ROOT}}pages/projects.html">Portfolio &amp; Case Studies</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="{{ROOT}}pages/blog.html">Studio Journal</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="{{ROOT}}pages/careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link py-2" href="{{ROOT}}pages/faq.html">FAQ</a></li>
+      </ul>
+      <div class="pt-4 border-top border-subtle">
+        <a href="{{ROOT}}pages/contact.html" class="btn btn-primary w-100 mb-2">Start a Discussion</a>
+        <p class="small text-secondary-ink mb-0">Bandung &middot; Jakarta &middot; +62 22 8765 4321</p>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- ===== END PARTIAL: NAVBAR / HEADER ===== -->
