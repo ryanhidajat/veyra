@@ -1,6 +1,6 @@
 ---
 version: alpha
-name: Mawar Sistem — Rose Editorial Corporate
+name: Rose Corp — Rose Editorial Corporate
 description: Tactile print-inspired 5-token rose palette paired with modular Bootstrap 5 company profile architecture.
 colors:
   primary: "#231F20"
@@ -46,7 +46,7 @@ components:
 
 ## Overview
 
-Mawar Sistem adapts the 5-token **Roseware Systems** visual identity (`#FAF6F0` cream, `#F7C6D0` rose, `#BCE0D5` seafoam, `#F6E2A1` butter, `#231F20` charcoal ink) onto the full modular **Bootstrap 5 Company Profile** structure (`partials/`, `sections/`, `pages/`). Zero gradients, zero generic Bootstrap blue (`#0d6efd`), and zero soft blur-shadow mush.
+Rose Corp adapts the 5-token **Roseware Systems** visual identity (`#FAF6F0` cream, `#F7C6D0` rose, `#BCE0D5` seafoam, `#F6E2A1` butter, `#231F20` charcoal ink) onto the full modular **Bootstrap 5 Company Profile** structure (`partials/`, `sections/`, `pages/`). Zero gradients, zero generic Bootstrap blue (`#0d6efd`), and zero soft blur-shadow mush.
 
 ## Colors
 

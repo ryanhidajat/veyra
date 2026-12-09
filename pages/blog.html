@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Journal Studio — Studio Rose Corp</title>
-  <meta name="description" content="Catatan lapangan Studio Rose Corp seputar sistem desain, otomasi manusiawi, dan performa web." />
+  <title>Studio Journal — Studio Rose Corp</title>
+  <meta name="description" content="Field notes from Rose Corp Studio on design systems, humane automation, and web performance." />
   <link rel="stylesheet" href="../assets/vendor/bootstrap.min.css" />
   <link rel="stylesheet" href="../assets/css/theme.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
 <!-- ===== START PARTIAL: TOP BAR (Optional — remove/toggle this block if not needed) ===== -->
 <div class="topbar py-2 border-bottom border-dark-subtle d-none d-md-block">
@@ -22,10 +22,8 @@
         <span aria-hidden="true">|</span>
         <a href="tel:+622****4321">+62 22 8765 4321</a>
       </div>
-      <div class="d-flex align-items-center gap-2" role="group" aria-label="Select language">
-        <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none fw-bold text-white" data-lang-btn="en" aria-pressed="true">EN</button>
-        <span aria-hidden="true">/</span>
-        <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none text-on-dark-muted" data-lang-btn="id" aria-pressed="false">ID</button>
+      <div class="d-flex align-items-center gap-2" aria-label="Language: English">
+        <span class="small fw-bold text-white">EN</span>
       </div>
     </div>
   </div>
@@ -137,14 +135,14 @@
   <div class="container">
     <nav aria-label="breadcrumb" class="mb-3">
       <ol class="breadcrumb mb-0">
-        <li class="breadcrumb-item"><a href="../index.html">Beranda</a></li>
+        <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
         <li class="breadcrumb-item active" aria-current="page">Journal</li>
       </ol>
     </nav>
     <div class="row align-items-end">
       <div class="col-lg-8">
-        <h1 class="display-6 fw-bold mb-2">Journal Studio</h1>
-        <p class="lead fs-6 mb-0" style="color: var(--ink); opacity: 0.85;">Esai singkat dari pekerjaan nyata—tentang sistem desain, otomasi yang masuk akal, dan kode yang tahan lama.</p>
+        <h1 class="display-6 fw-bold mb-2">Studio Journal</h1>
+        <p class="lead fs-6 mb-0" style="color: var(--ink); opacity: 0.85;">Short essays from real work—on design systems, sane automation, and code that lasts.</p>
       </div>
     </div>
   </div>
@@ -157,16 +155,16 @@
   <div class="container">
     <div class="row g-3 align-items-center mb-4">
       <div class="col-lg-7">
-        <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter kategori jurnal">
-          <button type="button" class="btn btn-sm btn-outline-primary filter-btn is-active" data-blog-cat="all" aria-pressed="true">Semua</button>
+        <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter journal categories">
+          <button type="button" class="btn btn-sm btn-outline-primary filter-btn is-active" data-blog-cat="all" aria-pressed="true">All</button>
           <button type="button" class="btn btn-sm btn-outline-primary filter-btn" data-blog-cat="desain" aria-pressed="false">Design Systems</button>
-          <button type="button" class="btn btn-sm btn-outline-primary filter-btn" data-blog-cat="otomasi" aria-pressed="false">Otomasi</button>
-          <button type="button" class="btn btn-sm btn-outline-primary filter-btn" data-blog-cat="performa" aria-pressed="false">Performa Web</button>
+          <button type="button" class="btn btn-sm btn-outline-primary filter-btn" data-blog-cat="otomasi" aria-pressed="false">Automation</button>
+          <button type="button" class="btn btn-sm btn-outline-primary filter-btn" data-blog-cat="performa" aria-pressed="false">Web Performance</button>
         </div>
       </div>
       <div class="col-lg-5">
-        <label for="blogSearchInput" class="visually-hidden">Cari artikel</label>
-        <input id="blogSearchInput" type="search" class="form-control" placeholder="Cari topik (misal: palet, otomasi, 100 KB)..." data-blog-search />
+        <label for="blogSearchInput" class="visually-hidden">Search articles</label>
+        <input id="blogSearchInput" type="search" class="form-control" placeholder="Search topics (e.g. palette, automation, 100 KB)..." data-blog-search />
       </div>
     </div>
 
@@ -177,47 +175,47 @@
             <span class="rw-pill rw-pill-rose">Design Systems</span>
             <time datetime="2026-11-24">24 Nov 2026</time>
           </div>
-          <h2 class="h5 mb-2"><a href="./post-detail.html" class="text-decoration-none">Kenapa Lima Warna Solid Sering Lebih Kuat daripada Palet Gradien</a></h2>
-          <p class="small text-secondary-ink mb-4">Catatan kami saat merombak antarmuka portal nasabah menggunakan 5 token ketat—lebih cepat dibaca dan mudah dirawat.</p>
-          <a href="./post-detail.html" class="mt-auto small fw-semibold">Baca Artikel &rarr;</a>
+          <h2 class="h5 mb-2"><a href="./post-detail.html" class="text-decoration-none">Why Five Solid Colors Often Beat Gradient Palettes</a></h2>
+          <p class="small text-secondary-ink mb-4">Our notes from rebuilding a customer portal interface with five strict tokens—faster to read, easier to maintain.</p>
+          <a href="./post-detail.html" class="mt-auto small fw-semibold">Read Article &rarr;</a>
         </article>
       </div>
 
       <div class="col-md-4" data-blog-item="otomasi">
         <article class="card card-corporate h-100 p-4 d-flex flex-column">
           <div class="d-flex justify-content-between small text-secondary-ink mb-3">
-            <span class="rw-pill rw-pill-seafoam">Otomasi</span>
+            <span class="rw-pill rw-pill-seafoam">Automation</span>
             <time datetime="2026-11-10">10 Nov 2026</time>
           </div>
-          <h2 class="h5 mb-2"><a href="./post-detail.html" class="text-decoration-none">Di Mana Titik Persetujuan Manusia Tetap Wajib Ada dalam Otomasi</a></h2>
-          <p class="small text-secondary-ink mb-4">Mengotomatiskan 100% proses finansial terdengar menarik di presentasi, tapi hampir selalu bermasalah di kasus tepi.</p>
-          <a href="./post-detail.html" class="mt-auto small fw-semibold">Baca Artikel &rarr;</a>
+          <h2 class="h5 mb-2"><a href="./post-detail.html" class="text-decoration-none">Where Human Approval Points Must Remain in Automation</a></h2>
+          <p class="small text-secondary-ink mb-4">Automating 100% of a financial process sounds great in a presentation, but it almost always breaks on edge cases.</p>
+          <a href="./post-detail.html" class="mt-auto small fw-semibold">Read Article &rarr;</a>
         </article>
       </div>
 
       <div class="col-md-4" data-blog-item="performa">
         <article class="card card-corporate h-100 p-4 d-flex flex-column">
           <div class="d-flex justify-content-between small text-secondary-ink mb-3">
-            <span class="rw-pill">Performa Web</span>
-            <time datetime="2026-10-29">29 Okt 2026</time>
+            <span class="rw-pill">Web Performance</span>
+            <time datetime="2026-10-29">29 Oct 2026</time>
           </div>
-          <h2 class="h5 mb-2"><a href="./post-detail.html" class="text-decoration-none">Memangkas Ukuran Halaman Company Profile di Bawah 100 KB</a></h2>
-          <p class="small text-secondary-ink mb-4">Cara kami memadukan Bootstrap 5 modular, SVG kustom, dan Vanilla JS agar situs terbuka instan di ponsel.</p>
-          <a href="./post-detail.html" class="mt-auto small fw-semibold">Baca Artikel &rarr;</a>
+          <h2 class="h5 mb-2"><a href="./post-detail.html" class="text-decoration-none">Trimming a Company Profile Page Under 100 KB</a></h2>
+          <p class="small text-secondary-ink mb-4">How we combine modular Bootstrap 5, custom SVG, and vanilla JS so the site opens instantly on phones.</p>
+          <a href="./post-detail.html" class="mt-auto small fw-semibold">Read Article &rarr;</a>
         </article>
       </div>
     </div>
 
     <div class="alert bg-butter border border-subtle rounded-0 mt-4 d-none" data-blog-empty>
-      Belum ada catatan yang cocok dengan kata kunci tersebut.
+      No entries match that keyword yet.
     </div>
 
-    <nav aria-label="Navigasi halaman jurnal" class="mt-5">
+    <nav aria-label="Journal page navigation" class="mt-5">
       <ul class="pagination justify-content-center mb-0">
-        <li class="page-item disabled"><span class="page-link">Sebelumnya</span></li>
+        <li class="page-item disabled"><span class="page-link">Previous</span></li>
         <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
         <li class="page-item"><a class="page-link" href="./blog.html">2</a></li>
-        <li class="page-item"><a class="page-link" href="./blog.html">Berikutnya</a></li>
+        <li class="page-item"><a class="page-link" href="./blog.html">Next</a></li>
       </ul>
     </nav>
   </div>
@@ -311,12 +309,12 @@
 <!-- ===== END PARTIAL: FOOTER ===== -->
 
 <!-- ===== START PARTIAL: FLOATING ACTION BUTTONS (Opsional) ===== -->
-<div class="fab-stack" aria-label="Tindakan cepat">
+<div class="fab-stack" aria-label="Quick actions">
   <a
-    href="../pages/contact.html#kontak-form"
+    href="../pages/contact.html#contact-form"
     class="fab-btn fab-wa"
-    title="Ngobrol Langsung / Kontak"
-    aria-label="Konsultasi cepat"
+    title="Chat directly / Contact"
+    aria-label="Quick consultation"
   >
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
       <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
@@ -326,8 +324,8 @@
     type="button"
     class="fab-btn fab-top"
     data-back-to-top
-    title="Kembali ke atas"
-    aria-label="Kembali ke atas halaman"
+    title="Back to top"
+    aria-label="Back to top of page"
   >
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
       <polyline points="18 15 12 9 6 15" />

@@ -1,5 +1,5 @@
 /**
- * Mawar Sistem — Rose Editorial Company Profile JS (Pure Vanilla JS, Zero jQuery)
+ * Rose Corp — Rose Editorial Company Profile JS (Pure Vanilla JS, Zero jQuery)
  * Identical modular interaction contract to company-profile-theme.
  */
 
@@ -116,7 +116,7 @@
         });
 
         if (projectCount) {
-          projectCount.textContent = `Menampilkan ${visible} studi kasus`;
+          projectCount.textContent = `Showing ${visible} case studies`;
         }
       });
     });
@@ -169,7 +169,7 @@
       if (!form.checkValidity()) {
         if (feedback) {
           feedback.className = 'alert alert-warning border border-subtle rounded-0 mt-3 mb-0 py-2 px-3 small';
-          feedback.textContent = 'Cek ulang kolom yang masih kosong atau format emailnya belum pas.';
+          feedback.textContent = 'Please double-check the empty fields and the email format.';
         }
         return;
       }
@@ -177,7 +177,7 @@
       if (feedback) {
         feedback.className = 'alert bg-seafoam border border-subtle rounded-0 mt-3 mb-0 py-2 px-3 small';
         feedback.textContent =
-          'Form tervalidasi di mode statis. Sambungkan atribut action form ini ke endpoint produksi Anda untuk menerima pesan langsung.';
+          'Form validated in static preview mode. Point this form\'s action attribute to your production endpoint to receive messages directly.';
       }
       form.reset();
       form.classList.remove('was-validated');
@@ -194,9 +194,9 @@
         if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
           await navigator.clipboard.writeText(window.location.href);
         }
-        if (copyUrlStatus) copyUrlStatus.textContent = 'Tautan tersalin.';
+        if (copyUrlStatus) copyUrlStatus.textContent = 'Link copied.';
       } catch {
-        if (copyUrlStatus) copyUrlStatus.textContent = 'Salin tautan dari bilah alamat.';
+        if (copyUrlStatus) copyUrlStatus.textContent = 'Copy the link from the address bar.';
       }
     });
   }
